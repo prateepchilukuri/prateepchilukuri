@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 -->
 # Prateep Sai Chilukuri
 
-### Aspiring Data Analyst | CSE (AI & ML) Graduate
+### Data Analyst | CSE (AI & ML) Graduate
 
 Welcome to my GitHub profile!
 
