@@ -26,13 +26,14 @@ I enjoy working with datasets, performing exploratory data analysis, building vi
 My goal is to continuously improve my technical skills and contribute to data-driven projects.
 
 ---
-Associate Software | PineXToken Labs
-Current Position
-Working as an Associate Software .
-Learning and exploring SEO concepts and practices.
-Understanding website optimization and search engine visibility.
-Exploring technical aspects of website development.
-Improving technical and professional skills.
+**Associate Software | PineXToken Labs**
+
+**Current Position**
+- Working as an Associate Software .
+- Learning and exploring SEO concepts and practices.
+- Understanding website optimization and search engine visibility.
+- Exploring technical aspects of website development.
+- Improving technical and professional skills.
 
 ## Technical Skills
 
