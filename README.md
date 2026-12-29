@@ -26,6 +26,7 @@ I enjoy working with datasets, performing exploratory data analysis, building vi
 My goal is to continuously improve my technical skills and contribute to data-driven projects.
 
 ---
+## Experience 
 **Associate Software | PineXToken Labs**
 
 **Current Position**
